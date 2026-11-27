@@ -387,6 +387,8 @@ The "Notes for demo" section at the end of the handbook is hidden from the AI, s
 
 | Name | EMP ID |
 |---|---|
-| Magesh | |
+| Mageshkannan U | 2000171738 |
+| Swathi V | 2000171741 |
+| Monika A | 2000171743 |
 
 Built for the Hexaware Mavericks Gen AI Designathon.
