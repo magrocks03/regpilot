@@ -1,0 +1,15 @@
+control_id,control_name,policy_ref,owner,owner_email,system,frequency,status
+CTL-001,Role-based access review,POL-01,Ravi Kumar,ravi.kumar@acmebank.in,Active Directory,Quarterly,Effective
+CTL-002,Admin MFA enforcement,POL-01,Ravi Kumar,ravi.kumar@acmebank.in,Azure AD,Continuous,Effective
+CTL-003,Patch management,POL-01,Suresh Iyer,suresh.iyer@acmebank.in,SCCM,Monthly,Partially Effective
+CTL-004,Incident logging,POL-02,Anita Desai,anita.desai@acmebank.in,ServiceNow,Continuous,Effective
+CTL-005,Regulatory incident reporting,POL-02,Anita Desai,anita.desai@acmebank.in,Manual Email,As needed,Not Tested
+CTL-006,Consent capture at onboarding,POL-03,Priya Nair,priya.nair@acmebank.in,Core Banking (Finacle),Continuous,Effective
+CTL-007,Data access request handling,POL-03,Priya Nair,priya.nair@acmebank.in,Manual Letter,As needed,Not Tested
+CTL-008,Record retention schedule,POL-04,Vikram Rao,vikram.rao@acmebank.in,Document Management System,Annual,Partially Effective
+CTL-009,KYC verification,POL-05,Meera Shah,meera.shah@acmebank.in,KYC Portal,Continuous,Effective
+CTL-010,Periodic KYC refresh,POL-05,Meera Shah,meera.shah@acmebank.in,KYC Portal,Monthly,Effective
+CTL-011,STR reporting to FIU-IND,POL-05,Meera Shah,meera.shah@acmebank.in,AML System,As needed,Effective
+CTL-012,Vendor onboarding assessment,POL-06,Arjun Mehta,arjun.mehta@acmebank.in,Vendor Portal,At onboarding,Effective
+CTL-013,Complaint tracking,POL-07,Kavita Joshi,kavita.joshi@acmebank.in,CRM,Continuous,Effective
+CTL-014,Cloud region approval,POL-08,Arjun Mehta,arjun.mehta@acmebank.in,Manual,As needed,Not Tested

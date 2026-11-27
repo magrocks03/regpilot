@@ -1,0 +1,6 @@
+backend/venv/
+backend/.env
+backend/__pycache__/
+backend/compliance.db
+frontend/node_modules/
+frontend/.next/
